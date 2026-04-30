@@ -2,8 +2,8 @@
 <template>
   <div class="test">
         <div class="wrapper">
-        <h3> Welcome To My Test Component </h3>
-        <h4> <router-link to="/"> Back to Home</router-link> </h4>
+        <h3 class="text-danger"> Welcome To My Test Component </h3>
+        <router-link to="/" class="btn btn-primary">Back to Home</router-link> 
         <!-- <app-header></app-header> -->
    </div>
   </div>
@@ -25,7 +25,7 @@
   padding: 10px ;
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
-  width: 80%;
+  width: 100%;
   max-width: 800px;
   margin: 0 auto;
 }
