@@ -1,0 +1,9 @@
+{
+  "posts": [
+    { "id": 1, "title": "first Post", "content": "first post content .", "date": "30:04:2026", "author": "hussien", "category": "testing", "views": 0},
+    { "id": 2, "title": "second Post", "content": "second post content .", "date": "30:04:2026", "author": "hussien", "category": "testing", "views": 0},
+    { "id": 3, "title": "third Post", "content": "third post content .", "date": "30:04:2026", "author": "hussien", "category": "testing", "views": 0},
+    { "id": 4, "title": "fourth Post", "content": "fourth post content .", "date": "30:04:2026", "author": "hussien", "category": "testing", "views": 0},
+    { "id": 5, "title": "fifth Post", "content": "fifth post content .", "date": "30:04:2026", "author": "hussien", "category": "testing", "views": 0}
+  ]
+}
